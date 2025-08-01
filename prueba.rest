@@ -1,0 +1,6 @@
+GET http://localhost:8080/greeting
+###
+GET http://localhost:8080/greeting?name=juan
+
+###
+GET http://localhost:8080/usuarios?id=1, cedula=163276975, nombre=Juan, correo=juancarlosm4rqu3z@gmail.com, usuario=juancar1osmarquez, contrasena=02112004
