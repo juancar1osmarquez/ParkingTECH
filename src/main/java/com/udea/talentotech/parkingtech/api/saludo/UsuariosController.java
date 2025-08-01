@@ -1,5 +1,6 @@
 package com.udea.talentotech.parkingtech.api.saludo;
 import java.util.concurrent.atomic.AtomicLong;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -38,8 +39,6 @@ public class UsuariosController {
         return entity;
     }
 
-    @RequestMapping("path", method=RequestMethod.GET)
-    public String requestMethodName(@RequestParam String param) {
-        return new String();
-    }
+    @DeleteMapping
+
 }
